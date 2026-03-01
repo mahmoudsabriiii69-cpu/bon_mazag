@@ -1,0 +1,257 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>بن مزاج</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Cairo', sans-serif;
+        }
+
+        body{
+            background-color:#f8f5f2;
+        }
+
+        header{
+            background:#3e2723;
+            color:white;
+            padding:20px 0;
+            text-align:center;
+        }
+
+        nav{
+            background:#5d4037;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ffcc80;
+        }
+
+        .hero{
+            background:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') no-repeat center center/cover;
+            height:500px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:50px;
+            background:rgba(0,0,0,0.6);
+            padding:20px 40px;
+            border-radius:10px;
+        }
+
+        section{
+            padding:60px 20px;
+            text-align:center;
+        }
+
+        .about{
+            max-width:800px;
+            margin:auto;
+            line-height:1.8;
+        }
+
+        .products{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:30px;
+        }
+
+        .card{
+            background:white;
+            width:300px;
+            border-radius:15px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.1);
+            overflow:hidden;
+            transition:0.4s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            margin:15px 0;
+            color:#3e2723;
+        }
+
+        .card p{
+            padding:0 15px 5px;
+        }
+
+        .price{
+            font-weight:bold;
+            color:#d84315;
+            margin-bottom:10px;
+        }
+
+        .buy-btn{
+            display:block;
+            margin:10px auto 20px;
+            padding:10px 20px;
+            background:#25D366; /* لون واتساب أخضر */
+            color:white;
+            text-decoration:none;
+            border-radius:8px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .buy-btn:hover{
+            background:#128C7E;
+        }
+
+        .testimonials{
+            background:#efebe9;
+        }
+
+        .testimonial{
+            max-width:600px;
+            margin:20px auto;
+            font-style:italic;
+        }
+
+        .contact{
+            background:#3e2723;
+            color:white;
+        }
+
+        .contact a{
+            color:#ffcc80;
+            text-decoration:none;
+        }
+
+        footer{
+            background:#2e1f1b;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+        @media(max-width:768px){
+            .products{
+                flex-direction:column;
+                align-items:center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- الهيدر -->
+<header>
+    <h1>بن مزاج</h1>
+    <p>طعم القهوة الأصلي... مزاجك اليومي</p>
+</header>
+
+<!-- شريط التنقل -->
+<nav>
+    <a href="#">الرئيسية</a>
+    <a href="#about">من نحن</a>
+    <a href="#products">منتجاتنا</a>
+    <a href="#contact">تواصل معنا</a>
+</nav>
+
+<!-- صورة الغلاف -->
+<div class="hero">
+    <h1>عيش المزاج مع كل فنجان ☕</h1>
+</div>
+
+<!-- قسم من نحن -->
+<section id="about">
+    <h2>من نحن</h2>
+    <div class="about">
+        <p>
+            بن مزاج هو محل متخصص في أجود أنواع البن المحوج والسادة،
+            بنختار حبوب القهوة بعناية علشان نوصل لك أفضل طعم وأعلى جودة.
+        </p>
+    </div>
+</section>
+
+<!-- قسم المنتجات -->
+<section id="products">
+    <h2>منتجاتنا</h2>
+    <div class="products">
+
+        <!-- بن محوج -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="بن محوج">
+            <h3>بن محوج</h3>
+            <p class="price">السعر: 80 جنيه</p>
+            <p>خلطة مميزة بطعم غني ومظبوط على مزاجك.</p>
+            <a href="https://wa.me/201070048489?text=السلام%20عليكم،%20عايز%20أشتري%20بن%20محوج" target="_blank" class="buy-btn">تواصل على واتساب</a>
+        </div>
+
+        <!-- بن سادة -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096" alt="بن سادة">
+            <h3>بن سادة</h3>
+            <p class="price">السعر: 70 جنيه</p>
+            <p>قهوة صافية بطعم أصلي لمحبي المزاج الرايق.</p>
+            <a href="https://wa.me/201070048489?text=السلام%20عليكم،%20عايز%20أشتري%20بن%20سادة" target="_blank" class="buy-btn">تواصل على واتساب</a>
+        </div>
+
+        <!-- قهوة تركي -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd" alt="قهوة تركي">
+            <h3>قهوة تركي</h3>
+            <p class="price">السعر: 90 جنيه</p>
+            <p>أفضل طحنه مخصوصة للقهوة التركي الأصلي.</p>
+            <a href="https://wa.me/201070048489?text=السلام%20عليكم،%20عايز%20أشتري%20قهوة%20تركي" target="_blank" class="buy-btn">تواصل على واتساب</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- آراء العملاء -->
+<section class="testimonials">
+    <h2>آراء العملاء</h2>
+    <div class="testimonial">
+        "أحلى بن شربته في حياتي!"
+    </div>
+</section>
+
+<!-- التواصل -->
+<section id="contact" class="contact">
+    <h2>تواصل معنا</h2>
+    <p>📍 القاهرة - مصر</p>
+    <p>📞 01070048489</p>
+    <p>📧 info@benzag.com</p>
+</section>
+
+<!-- الفوتر -->
+<footer>
+    © 2026 جميع الحقوق محفوظة - بن مزاج
+</footer>
+
+</body>
+</html>
